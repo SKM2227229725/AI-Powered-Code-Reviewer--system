@@ -1,4 +1,4 @@
-# AI-Powered Code Reviewer & Quality Assistant
+# AI-Powered Code Review system 
 
 An intelligent, privacy-first developer utility tool designed to automate static syntax analysis, evaluate PEP-257 documentation compliance, and supply AI-driven refactoring recommendations for Python repositories.
 
